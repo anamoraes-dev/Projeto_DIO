@@ -23,11 +23,9 @@ Esse diagrama reforça a aplicação prática dos recursos da AWS e mostra como 
 
 ## 📊 Diagrama de Arquitetura  
 
-O diagrama elaborado ilustra a comunicação entre os componentes de uma aplicação em nuvem voltada ao **processamento de imagens**, detalhando etapas como:  
+O diagrama abaixo representa a arquitetura proposta no desafio, com foco no processamento de imagens na nuvem:  
 
-1. Upload e armazenamento das imagens.  
-2. Processamento via instância EC2.  
-3. Organização e disponibilização dos arquivos tratados.  
+![Diagrama de Arquitetura](./Diagrama_DIO.jpeg)
 
 ## ✅ Conclusão  
 
